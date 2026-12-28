@@ -1,0 +1,17 @@
+{
+  "name": "expandx-tejoerp",
+  "owner": {
+    "name": "ExpandX",
+    "url": "https://github.com/ExpandXSol"
+  },
+  "metadata": {
+    "description": "ExpandX plugins for TejoERP"
+  },
+  "plugins": [
+    {
+      "name": "tejoerp-connector",
+      "source": "./",
+      "description": "Everything the TejoERP mobile app can do, and EVA, in Claude, with your own TejoERP account."
+    }
+  ]
+}

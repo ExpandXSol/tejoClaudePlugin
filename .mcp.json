@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tejoerp": {
+      "type": "http",
+      "url": "https://claude.expandx.in/mcp"
+    }
+  }
+}
