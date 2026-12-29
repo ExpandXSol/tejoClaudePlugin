@@ -2,7 +2,7 @@
   "mcpServers": {
     "tejoerp": {
       "type": "http",
-      "url": "https://claude.expandx.in/mcp"
+      "url": "https://mcp.expandx.in/mcp"
     }
   }
 }

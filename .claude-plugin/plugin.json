@@ -1,8 +1,8 @@
 {
   "name": "tejoerp-connector",
   "displayName": "TejoERP Connector",
-  "version": "3.1.0",
-  "description": "Connects Claude to TejoERP with your own TejoERP account: everything the TejoERP mobile app can do (stock, production, purchase, sales, invoices, leads, attendance, leave, projects, chat) and EVA, TejoERP's assistant.",
+  "version": "3.3.0",
+  "description": "Connects Claude to TejoERP with your own TejoERP account: everything the TejoERP mobile app can do (stock, production, purchase, sales, invoices, leads, attendance, leave, projects, chat), production planning, and EVA, TejoERP's assistant.",
   "author": {
     "name": "ExpandX"
   },

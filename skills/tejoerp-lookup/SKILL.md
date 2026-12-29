@@ -29,6 +29,11 @@ Answer from live TejoERP data with the `tejoerp` tools. Never guess figures. If 
 | Sales orders | `search_sales_orders` |
 | Invoices of an order or a customer | `list_sales_invoices` (needs `oa_key` or `customer_id`) |
 | One invoice with its items | `get_sales_invoice` |
+| The last production plan made here, its late orders and its approval | `get_production_plan` |
+| Attendance list of a day: present, absent, late, half day, on leave | `list_team_attendance` |
+| Attendance of a month or a part of it: present, absent and late days, hours, leave | `get_attendance_report` |
+| Recorded absences: leave without pay, ESIC leave | `get_absent_report` |
+| Leave balance, leave taken, leave ledger of an employee | `get_leave_card` |
 | Anything else in the mobile app | `find_app_calls`, then `read_app_data` |
 | Figures and reports across modules that no call gives | `ask_eva` (see the `tejoerp-updates` skill first: EVA can also change data) |
 
