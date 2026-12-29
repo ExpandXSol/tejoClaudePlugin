@@ -27,7 +27,7 @@ Answer from live TejoERP data with the `tejoerp` tools. Never guess figures. If 
 | Purchase orders | `list_purchase_orders`, `search_purchase_orders`, `get_purchase_order` |
 | Purchase requests | `list_purchase_requests`, `get_purchase_request` |
 | Sales orders | `search_sales_orders` |
-| Invoices of an order or a customer | `list_sales_invoices` (needs `oa_key` or `customer_id`) |
+| Sales invoices of the company, a period, a customer or an order | `list_sales_invoices` |
 | One invoice with its items | `get_sales_invoice` |
 | The last production plan made here, its late orders and its approval | `get_production_plan` |
 | Attendance list of a day: present, absent, late, half day, on leave | `list_team_attendance` |

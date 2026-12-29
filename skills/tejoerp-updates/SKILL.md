@@ -21,6 +21,7 @@ These tools change live ERP data as the signed-in user. Every change needs that 
   by 05/01/2027", "keep the next 3 days as they are", "put late orders first", "plan with overtime", "undo"). Then call
   `get_production_plan` until its status is `ready`, and show late orders, days late, what the change cost and the other plans.
   **`send_plan_for_approval`** sends a draft to a colleague who may release it.
+- Bills, expense claims, advances, the user's own leave, missed punches and `list_my_approvals`: see the skill `tejoerp-requests`.
 - **`change_app_data`**: every other change of the mobile app. Find the call with `find_app_calls` (kind `write`).
 - **`ask_eva`**: a question to EVA in the user's own EVA chat. EVA can carry out ERP actions too.
 
