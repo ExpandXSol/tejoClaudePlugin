@@ -1,8 +1,8 @@
 ---
 name: tejoerp-finance
 description: >-
-  Finance figures of the company from TejoERP, view only: money to receive from customers, money to pay to suppliers, and profit
-  and loss. Use for "who owes us money", "outstanding of …", "receivables older than 90 days", "what must we pay this week",
+  Finance figures of the company from TejoERP, view only: money to receive from customers, money to pay to suppliers, profit and
+  loss, balance sheet, trial balance, ledgers, ratios and the finance dashboard. Use for "who owes us money", "outstanding of …", "receivables older than 90 days", "what must we pay this week",
   "how much do we owe …", "profit this quarter", "compare with last year", or a finance summary for a meeting.
 ---
 
@@ -14,6 +14,10 @@ description: >-
 | Invoices of a period, paid or unpaid | `list_sales_invoices`; `invoiced` and `open` are the totals of all that match |
 | What we owe, what falls due | `get_payables`; `due_until` = the last day asked for, it includes everything already overdue |
 | Profit or loss of a period | `get_profit_and_loss`; `compare` = `previous_period` or `previous_year`; `ledgers` only when asked for details |
+| Finance dashboard: returns, ratios, alerts, health score, 13-week cash | `get_finance_dashboard`; one `widget` at a time, only those the question needs |
+| Why a figure is what it is | `get_finance_figure` with a `key` of the dashboard; then `get_ledger_entries` with an `account_code` |
+| Balance sheet, trial balance, chart of accounts | `get_financial_statement`; `ledgers` only when asked for details; `location` for one branch |
+| Which customers, suppliers or employees make up a ledger balance | `get_ledger_parties`; then `get_ledger_entries` with the `party` |
 
 ## Reading the figures
 
@@ -21,7 +25,7 @@ description: >-
 - `ageing` counts from the invoice date, `overdue_days` from the due date. Say which one you use.
 - "This week", "this quarter", "last month": work out the dates, and show them in the answer. Quarters follow the financial year.
 - Profit and loss works inside one financial year. If the answer says `shortened`, ask for the other year separately.
-- If there is a `warning`, or an amount is null (not calculated yet), say so next to the profit.
+- If there is a `warning`, `warnings` or a `note`, or an amount is null (not calculated yet), say so next to the profit.
 - The figures are those booked in TejoERP so far. A month whose bills are not booked yet shows too much profit.
 
 ## Answering
