@@ -4,6 +4,7 @@ Lets Claude use TejoERP with your own TejoERP account: everything the TejoERP mo
 
 - **Look up:** items and stock, today's work orders, BOMs, purchase orders and requests, sales orders and invoices, leads, quotations, customers, complaints, attendance, leave, expenses, GRN, stock audit, dispatch, projects and more.
 - **Change, after your yes:** raise purchase requests, create orders, book production, apply for and approve leave, approve documents, create leads and tasks, send chat messages.
+- **Leads:** find, read and change leads, and complete their empty fields from the web when your administrator has turned this on.
 - **EVA:** ask EVA and get the answer in Claude.
 
 ## Connect
