@@ -11,7 +11,8 @@ description: >-
 | Question | Tool |
 |---|---|
 | Who owes us, overdue and ageing | `get_receivables`; `by="invoice"` for the invoices of one customer |
-| Invoices of a period, paid or unpaid | `list_sales_invoices`; `invoiced` and `open` are the totals of all that match |
+| Invoices of a period, paid or unpaid | `list_sales_invoices`; totals of all that match: `before_tax` (sales without GST, as on the ERP dashboards), `invoiced` (with GST), `open` |
+| "Sales", "turnover" | `before_tax` of `list_sales_invoices`; say that it is without GST. Profit & Loss is lower by the credit notes |
 | What we owe, what falls due | `get_payables`; `due_until` = the last day asked for, it includes everything already overdue |
 | Profit or loss of a period | `get_profit_and_loss`; `compare` = `previous_period` or `previous_year`; `ledgers` only when asked for details |
 | Finance dashboard: returns, ratios, alerts, health score, 13-week cash | `get_finance_dashboard`; one `widget` at a time, only those the question needs |
